@@ -1,0 +1,52 @@
+{
+  "apps": [
+    {
+      "name": "Bitwarden",
+      "url": "https://vault.bitwarden.com",
+      "icon": "https://cdn.iconscout.com/icon/free/png-512/bitwarden-2752230-2285047.png",
+      "color": "#175DDC"
+    },
+    {
+      "name": "Le Chat",
+      "url": "https://chat.mistral.ai/chat",
+      "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Mistral_AI_logo_%282025%E2%80%93%29.svg/1280px-Mistral_AI_logo_%282025%E2%80%93%29.svg.png",
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "Super Productivity",
+      "url": "https://app.super-productivity.com/",
+      "icon": "https://play-lh.googleusercontent.com/ckQzrUqHuBBhK3pL8xNkJYVA1-SFyJofju6GZ6J1YIaYBPEdIxORctpAvJBHjLMrKIE",
+      "color": "#0B77D2"
+    },
+    {
+      "name": "QR-Generator",
+      "url": "https://qr1.at/",
+      "icon": "https://firmenbild.com/wp-content/uploads/qr1-300x300.png",
+      "color": "#101641"
+    },
+    {
+      "name": "Maps",
+      "url": "https://osmand.net/map/",
+      "icon": "https://upload.wikimedia.org/wikipedia/commons/1/19/Osmand_logo.svg",
+      "color": "#FF8D0A"
+    },
+    {
+      "name": "Ground News",
+      "url": "https://ground.news/",
+      "icon": "https://play-lh.googleusercontent.com/61Y1REKFBgC1C6YxQwZA56516gR1zCw-HIaNyP_WV_MnR6Fuofzd8-uWBHzKxZP7mwM",
+      "color": "#262626"
+    },
+    {
+      "name": "NotebookLM",
+      "url": "https://notebooklm.google.com/",
+      "icon": "https://static.vecteezy.com/system/resources/previews/072/969/377/non_2x/google-notebook-lm-logo-icon-high-resolution-free-vector.jpg",
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "Browser",
+      "url": "https://www.ecosia.org/",
+      "icon": "https://discuss.haiku-os.org/uploads/default/original/2X/9/918332cb46d6d24aeb4269a8cf797088edf85e11.png",
+      "color": "#63B9B0"
+    }
+  ]
+}

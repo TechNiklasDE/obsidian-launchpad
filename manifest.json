@@ -1,0 +1,10 @@
+{
+    "id": "obsidian-launchpad-plugin",
+    "name": "Launchpad",
+    "version": "1.0.0",
+    "minAppVersion": "1.0.0",
+    "description": "Ein Starter für Web-Apps direkt im Obsidian-Vault",
+    "author": "Niklas Weinmann",
+    "authorUrl": "https://techniklas.bio.link",
+    "isDesktopOnly": true
+}
